@@ -1,9 +1,14 @@
 {
   "app": {
-    "version": "6.0",
-    "url": "https://github.com/sound6795/chessone/releases/download/files/ChessOne-Setup-6.0.zip",
-    "notes": "Latest ChessOne release."
+    "version": "6.1",
+    "url": "https://github.com/sound6795/chessone/releases/download/files/ChessOne-Setup-6.1.zip",
+    "notes": "Faster, steadier release: background saves and properties, smoother indexing, in-app updates, add games from The Week in Chess."
   },
-  "databases": []
+  "databases": [
+    {
+      "name": "ELO above 2400",
+      "games": 1048000,
+      "url": "https://github.com/sound6795/chessone/releases/download/files/ELO-above-2400.c1g"
+    }
+  ]
 }
-    
