@@ -4,11 +4,6 @@
     "url": "https://github.com/sound6795/chessone/releases/download/files/ChessOne-Setup-6.0.zip",
     "notes": "Latest ChessOne release."
   },
-  "databases": [
-    {
-      "name": "ChessOne Master",
-      "games": 13500000,
-      "url": "https://github.com/sound6795/chessone/releases/download/files/ChessOne-Master.c1g"
-    }
-  ]
+  "databases": []
 }
+    
